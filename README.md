@@ -1,5 +1,6 @@
 # forEach()
 Run a function for each element
+
 const number =[
 1,2,3
 ];
